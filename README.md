@@ -1,6 +1,6 @@
 # RCU-Token: Reaction-Center Unit Tokenization for Retrosynthesis Language Models
 
-Official code and derived results for the manuscript **"Reaction-Center Unit Tokenization for Retrosynthesis Language Models: Vocabulary, Taxonomy, and Learnability"** (Chemical Science submission, 2026; release v1.0.0).
+Official code and derived results for the manuscript **"Reaction-Center Unit Tokenization for Retrosynthesis Language Models: Vocabulary, Taxonomy, and Decision-Chain Compression"** (Chemical Science submission, 2026; release v1.0.0).
 
 The reaction-center unit (RCU) is a typed token centered on the bond-forming atom of a retrosynthetic disconnection: a functional-group match (27 SMARTS, fixed priority) is preferred when available, otherwise a radius-2 topological signature is used. Each disconnection is serialized as a short sequence of RCU tokens paired with leaving-group descriptors. The repository contains the data-processing, tokenization, training, evaluation and figure-generation code, the six matched G4 tokenization datasets, vocabularies, evaluation outputs and the 500-case human gold standard.
 
@@ -15,11 +15,11 @@ The reaction-center unit (RCU) is a typed token centered on the bond-forming ato
 | Characters | 24.00 | 0.2768 ± 0.0070 | 0.511 | 10.66 ± 0.18 |
 | BPE (learned subword) | 11.91 | 0.2316 ± 0.0038 | 0.454 | 12.80 ± 0.14 |
 
-- Vocabulary: 574,507 whole-synthon types / 879,140 instances (type/instance ratio 0.654; N >= 3 coverage 33.2%) versus 11,363 RCU types / 499,592 instances (ratio 0.0227; 3,852 types cover 98.2%).
-- Human gold standard (500 stratified cases, two independent rounds): 458/500 = 91.6% (95% CI 88.8-93.7%; Fisher p = 0.87 between rounds); method-level defects <= 1.7%.
-- Data efficiency: 5% RCU data (8,087 reactions) matches or exceeds 50% of other representations at an 8-epoch budget; ~10x efficiency.
+- Vocabulary (matched denominator, 499,592 tokenized instances): whole-synthon units give 333,984 types (ratio 0.6685; 20,749 types with N >= 3 cover 31.6%) versus 11,363 RCU types (ratio 0.0227; 3,852 types cover 98.2%). Corpus-wide whole-synthon audit including 375,979 whole-molecule fragments: 879,140 instances, 574,507 types (0.654), 33.2% coverage.
+- Human gold standard (500 stratified cases, two independent rounds): 458/500 = 91.6% (95% CI 88.8-93.7%); the two rounds gave 92.0% and 91.3% (Fisher p = 0.87, a test for difference, not equivalence); method-level defects <= 1.7%.
+- Data efficiency: with 5% of the training data (8,087 reactions) RCU reaches 9.4%, exceeding atom (7.4%) and character (6.4%) baselines trained on 50% of the data and approaching BRICS fragments (10.0%); it remains below the attribute-augmented variant (19.1% at 50%).
 - Out-of-distribution and scaling: RCU remains first on a scaffold-disjoint split (0.2858), a temporal split (0.2668) and across 3.36M / 7.9M / 20.5M-parameter models (0.2378 / 0.3299 / 0.4051 at 10 epochs, seed 42).
-- Mechanism: decision-chain compression. RCU has the lowest sequence-level residual information (5.75 bits/sequence) with fewer sequential decisions, while per-token accuracy is not better than atom or character tokens (teacher-forced token accuracy 0.753 vs 0.885 / 0.918; bits/token 1.560 vs 0.599 / 0.427).
+- Mechanism: decision-chain compression. RCU has the lowest sequence-level residual information (5.75 bits/sequence) with fewer sequential decisions, while per-token accuracy is not better than atom or character tokens (teacher-forced token accuracy 0.753 vs 0.885 / 0.918; bits/token 1.560 vs 0.599 / 0.427). Type-level loss: 333,984 unique synthons collapse onto 11,363 RCU tokens (mean 29.4 synthons/token; median 1; p95 28; max 72,577 for [FG:aryl@C]).
 
 ## Repository layout
 
@@ -29,10 +29,10 @@ src/                       Python source (data preparation, RCU extraction, toke
 data/g4c/<variant>/        Matched G4 datasets (train 161,755 / val 20,341 / test 20,011)
 data/vocab/                Vocabularies for rcu, attr, atom, frag, char, bpe
 data/gold_standard/        500-case gold standard (first 200 + extension 300) with verdicts and notes
+data/splits_reactype_compact.parquet  Split assignments, year and T1-T5 labels for 541,791 serialized reactions
 data/eval/                 Per-run evaluation outputs (G4 main, efficiency, U1 NLL/bits, OOD, scaling, U6 pilot)
 figures/                   Submission figures at 600 dpi (PNG)
-reports/                   Result tables and analysis notes (selected)
-SI/                        Supplementary Information text and data workbook (Tables S1-S12)
+SI/                        Supplementary Information text and data workbook (Tables S1-S13)
 ```
 
 ## Reproducing the main table
@@ -53,9 +53,9 @@ The data preparation pipeline expects the public USPTO grants dataset (Lowe, 197
 
 ## Data and code availability
 
-- Code, RCU vocabularies, the six G4 datasets, evaluation outputs and the 500-case annotation table are in this repository (tag `v1.0.0`).
-- Supplementary Information (text and Tables S1-S12, including full run manifest) is in `SI/`.
-- The deduplicated 1,090,333-reaction table, split assignments and reaction-type assignments are available from the corresponding author on reasonable request and will be deposited at Zenodo upon acceptance.
+- Code, RCU vocabularies, the six G4 datasets, evaluation outputs, the 500-case annotation table and the compact split/reaction-type table are in this repository (tag `v1.0.0`).
+- Supplementary Information (text and Tables S1-S13, including full run manifest) is in `SI/`.
+- The full deduplicated 1,090,333-reaction table is available from the corresponding author on reasonable request and will be deposited at Zenodo upon acceptance; split and reaction-type assignments for the 541,791 serialized reactions are included as `data/splits_reactype_compact.parquet`.
 - Source reactions derive from the public USPTO grants dataset released by Lowe (1976-Sep 2016). No proprietary or subscription reaction database was used.
 
 ## License

@@ -1,18 +1,18 @@
 # Supplementary Information
 
-**Reaction-Center Unit Tokenization for Retrosynthesis Language Models: Vocabulary, Taxonomy, and Learnability**
+**Reaction-Center Unit Tokenization for Retrosynthesis Language Models: Vocabulary, Taxonomy, and Decision-Chain Compression**
 
 Cheng-Yan Wu, Yutong Li, Hongtao Zhang, Tianyu Liang, Mingyu Tian, Yang Li, Keli Zhong and Lijun Tang
 
 College of Chemistry, Bohai University, Jinzhou 121013, China
 
-> This file is the text of the Supplementary Information (SI). Machine-readable tables S1–S12 are provided in `CS_RCU-Token_SI_data.xlsx`. References cited here use the numbering of the main article.
+> This file is the text of the Supplementary Information (SI). Machine-readable tables S1–S13 are provided in `CS_RCU-Token_SI_data.xlsx`. References cited here use the numbering of the main article.
 
 ---
 
 ## SI-1 Data, sanitization and deduplication
 
-Source: public USPTO grants dataset (Lowe), 1,808,937 records (1976–September 2016). CXSMILES extensions (`|...|` blocks appended to reaction strings) were removed before splitting into reactants and products; each component was sanitized with RDKit 2024.09.6. Sanitization failures were 754 records (0.04%). Reactions were deduplicated by a canonical key built from unmapped, RDKit-canonicalized reactant and product SMILES sorted by string; 1,090,333 unique transformations were retained (removed 718,604 duplicates). Of the duplicates, 1.22% were the same reaction recorded twice in one patent; the remainder correspond to the same transformation disclosed in multiple patents (median report count 1; maximum 282; 5,849 transformations reported at least ten times). All frequency counts in the main text use unique transformations.
+Source: public USPTO grants dataset (Lowe), 1,808,937 records (1976–September 2016). CXSMILES extensions (`|...|` blocks appended to reaction strings) were removed before splitting into reactants and products; each component was sanitized with RDKit 2024.09.6. Sanitization failures were 754 records (0.04%). Reactions were then deduplicated by a canonical key built from unmapped, RDKit-canonicalized reactant and product SMILES sorted by string; 1,090,333 unique transformations were retained after removing 717,850 duplicates from the 1,808,183 sanitized records (39.7% duplicate rate). Of the duplicates, 1.22% were the same reaction recorded twice in one patent; the remainder correspond to the same transformation disclosed in multiple patents (median report count 1; maximum 282; 5,849 transformations reported at least ten times). All frequency counts in the main text use unique transformations.
 
 Atom mapping for labelling used RXNMapper on all unique reactions; 1,088,647 reactions (99.85%) returned a mapping, and 554,842 (51.0%) had confidence ≥ 0.6 and form the high-confidence set (median confidence 0.613). Mapping was used only to construct labels offline; inference uses unmapped product SMILES in all models.
 
@@ -55,7 +55,7 @@ Questionnaire: each case displays the product, substrate with reactive atoms hig
 
 First round (200 cases; T1/T3/T2/T3b 40 each; T4/T4b 20 each): 82.5% correct initially. Reading notes exposed two rule problems: (i) fragment direction had been inferred from fragment size rather than from `__keep` atom provenance; (ii) T4b had been routed to the whole-molecule path instead of normal RCU extraction. Both were corrected before a blind re-review of 110 cases, after which 184/200 = 92.0% were correct (95% CI 87.4–95.0).
 
-Extension round (300 cases; T1/T3/T2/T3b 60 each; T4/T4b 30 each; disjoint record identifiers; labeled by a second annotator with organic chemistry background): 274/300 = 91.33% correct (95% CI 87.6–94.0); 12 too coarse, 14 wrong. Combined: 458/500 = 91.6% (95% CI 88.8–93.7); Fisher exact p = 0.87 between rounds. Per-type combined: T3 99/100; T4b 49/50; T1 96/100; T4 46/50; T3b 87/100; T2 81/100.
+Extension round (300 cases; T1/T3/T2/T3b 60 each; T4/T4b 30 each; disjoint record identifiers; labeled by a second annotator with organic chemistry background): 274/300 = 91.33% correct (95% CI 87.6–94.0); 12 too coarse, 14 wrong. Combined: 458/500 = 91.6% (95% CI 88.8–93.7); Fisher exact p = 0.87 between rounds; this test compares rates in independent samples and does not establish equivalence. Per-type combined: T3 99/100; T4b 49/50; T1 96/100; T4 46/50; T3b 87/100; T2 81/100.
 
 Non-correct extension cases (n=26): 21 attributable to record noise or uninterpretable records (solvent listed as substrate, missing main substrate, implausible reaction); 5 rule-level (1.7%, 95% CI 0.7–3.8%): one multi-leaving-group center, one attachment-point error, three T4 cases with a clear leaving group. Per-case verdicts and notes are in Table S10; the 26 non-correct extension cases in Table S11. A formal inter-annotator κ on identical items is not available (the two rounds annotated disjoint samples).
 
@@ -67,7 +67,7 @@ Variants: rcu; attr (rcu plus `[AT:HYB=...]`, `[AT:DCHI=...]`, `[AT:PKA=...]`, `
 
 Training: encoder–decoder Transformer, d=256, 8 heads, 3 encoder + 3 decoder layers, feed-forward 1,024, dropout 0.1, 7.9 M parameters; AdamW, lr 3×10⁻⁴, 2,000-step linear warm-up then cosine to zero; batch 256; label smoothing 0.05; 20 epochs; seeds 42/43/44; checkpoint selected by exact match on a fixed 4,000-example validation subset; single evaluation on full test (20,011).
 
-Evaluation: exact match = sequence equality after truncating at EOS; token accuracy = matching positions / reference length (missing positions = error); reuse = fraction of predicted tokens not `<unk_rcu>`. Per-seed runs are in Table S4; efficiency S5; OOD S6; scaling S7; NLL/bits and derived quantities S8; run manifest S12. BPE merge sweep (exploration on 3,000 training subgraphs; mean token length): 200 merges 13.54; 400 12.99; 800 12.60; 1,400 12.38; 2,400 12.21; 4,000 ≈ 12.1 on the sample (11.86–11.91 on full train/test). Compression saturation motivated the 4,000-merge choice.
+Evaluation: exact match = sequence equality after truncating at EOS; token accuracy = matching positions / reference length (missing positions = error); reuse = fraction of predicted tokens not `<unk_rcu>`. Per-seed runs are in Table S4; efficiency S5; OOD S6; scaling S7; NLL/bits and derived quantities S8; matched whole-synthon/RCU vocabulary counts S13; run manifest S12. Only one BPE configuration (4,000 merges, vocabulary 4,048, Whitespace pre-tokenizer) was evaluated in G4; other subword tokenizers or merge settings were not exhaustively tuned. BPE merge sweep (exploration on 3,000 training subgraphs; mean token length): 200 merges 13.54; 400 12.99; 800 12.60; 1,400 12.38; 2,400 12.21; 4,000 ≈ 12.1 on the sample (11.86–11.91 on full train/test). Compression saturation motivated the 4,000-merge choice.
 
 Data efficiency: fixed subsets 1%, 5%, 10%, 25%, 50% of the 161,755 training records; 8 epochs; seed 42; test n=8,000 (random_state=0); 1% (1,617 records) gave 0 exact match for every variant and no checkpoint. OOD: scaffold split (train 167,794; test 19,242) and time split (train 112,748; test 45,758); 20 epochs; seed 42; five variants (BPE not run). Model-size scaling: d=128, 256, 512 (3.36, 7.9, 20.5 M parameters for the RCU output vocabulary); 10 epochs; seed 42; five variants; test n=20,011.
 
@@ -75,7 +75,7 @@ Data efficiency: fixed subsets 1%, 5%, 10%, 25%, 50% of the 161,755 training rec
 
 Table S3 reports all five definitions on the 499,592 tokenized instances: C (r=2 + functional groups; 11,363 types; 98.18% coverage at N≥3); r=1 (4,405 types; 99.31%); r=3 (30,046; 94.80%); FG-only to element fallback (40 types; 100%; top class `[EL:C]` 46.75%); topology-only (20,489; 96.81%). Agreement with C at instance level: r=1 44.2%, r=3 47.6%, FG-only 41.0%, topology-only 59.0%. Type/instance ratios: 0.0227, 0.0088, 0.0601, 0.0001, 0.0410.
 
-The original raw pools for the definition sensitivity were 503,161 instances with an attachment point (336,945 unique synthons; 3,569 failed tokenization). For the main vocabulary statistics, 499,592 instances successfully tokenized; 371,760 unique synthons, of which 233,600 map to 8,157 RCU tokens (mean 28.6, median 1, p95 26, max 37,863).
+The raw pool contained 503,161 attachment-bearing instances (336,945 unique synthons). Of these, 3,569 instances (2,961 unique structures) failed tokenization, leaving 499,592 instances and 333,984 unique synthons for the main vocabulary statistics. On the same 499,592 instances, whole-synthon units give 333,984 types (type/instance ratio 0.6685; 20,749 types with N≥3 covering 31.6%), versus 11,363 RCU types (ratio 0.0227; 3,852 types covering 98.2%). Collapsing the 333,984 unique synthons onto 11,363 RCU tokens gives a mean of 29.4 distinct synthons per token (median 1; 95th percentile 28; maximum 72,577 for `[FG:aryl@C]`; `[FG:aniline@N]` merges 19,909).
 
 ## SI-7 End-to-end pilot (not used as main evidence)
 
@@ -83,7 +83,7 @@ A pilot two-stage "product → reactants" experiment was run on a 60,000-reactio
 
 ## SI-8 Software and data deposit
 
-Python 3.12; RDKit 2024.09.6; torch 2.8.0 (GPU runs) / 2.x (CPU); pandas 3.1.2; pyarrow 26.0.1; matplotlib 3.11.2; tokenizers 0.23.3. The public repository (https://github.com/chengyanwu-bhu/rcu-token, release v1.0.0) contains the code (data processing, RCU extraction, tokenization, model training, evaluation and `make_figures.py`), vocabularies, G4 datasets, evaluation JSON/CSV outputs, gold-standard tables and figure source data; the full deduplicated reaction table, split assignments and T1–T5 type assignments are available from the corresponding author and will be deposited at Zenodo upon acceptance. Seeds and versions are stated above. No proprietary or subscription database was used in this work.
+Python 3.12; RDKit 2024.09.6; torch 2.8.0 (GPU runs) / 2.x (CPU); pandas 3.1.2; pyarrow 26.0.1; matplotlib 3.11.2; tokenizers 0.23.3. The public repository (https://github.com/chengyanwu-bhu/rcu-token, release v1.0.0) contains the code (data processing, RCU extraction, tokenization, model training, evaluation and `make_figures.py`), vocabularies, G4 datasets, evaluation JSON/CSV outputs, gold-standard tables, figure source data and a compact table of split assignments and T1–T5 labels for the 541,791 serialized reactions; the full deduplicated reaction table is available from the corresponding author and will be deposited at Zenodo upon acceptance. Seeds and versions are stated above. No proprietary or subscription database was used in this work.
 
 ## SI-9 Supplementary references
 
