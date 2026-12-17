@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the associated article and this release."
+type: software
+title: "RCU-Token: Reaction-Center Unit Tokenization for Retrosynthesis Language Models"
+version: 1.0.0
+date-released: 2026-12-17
+authors:
+  - family-names: Wu
+    given-names: Cheng-Yan
+  - family-names: Li
+    given-names: Yutong
+  - family-names: Zhang
+    given-names: Hongtao
+  - family-names: Liang
+    given-names: Tianyu
+  - family-names: Tian
+    given-names: Mingyu
+  - family-names: Li
+    given-names: Yang
+  - family-names: Zhong
+    given-names: Keli
+  - family-names: Tang
+    given-names: Lijun
+repository-code: "https://github.com/chengyanwu-bhu/rcu-token"
+license: MIT
+keywords:
+  - retrosynthesis
+  - reaction-center unit
+  - tokenization
+  - cheminformatics
+  - reaction prediction

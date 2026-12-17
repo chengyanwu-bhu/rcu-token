@@ -1,0 +1,34 @@
+{
+ "n": 20011,
+ "nll_nats_per_seq": 3.9615,
+ "bits_per_seq": 5.7153,
+ "nll_nats_per_token": 1.0745,
+ "bits_per_token": 1.5502,
+ "uni_bits_per_token": 5.1758,
+ "excess_bits_per_token": -3.6257,
+ "mean_ref_len": 2.687,
+ "teacher_tok_acc": 0.7544,
+ "greedy_exact": 0.4022,
+ "reuse": 0.9983,
+ "exact_by_len": {
+  "2": {
+   "exact": 0.4392,
+   "n": 15495
+  },
+  "5": {
+   "exact": 0.2763,
+   "n": 4466
+  },
+  "8": {
+   "exact": 0.0294,
+   "n": 34
+  },
+  "11": {
+   "exact": 0.4375,
+   "n": 16
+  }
+ },
+ "ckpt": "/root/runs/g4/main/rcu/seed42/ckpt/best.pt",
+ "data": "/root/synthon_token/data/processed/g4c/rcu",
+ "split": "test"
+}

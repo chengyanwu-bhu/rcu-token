@@ -1,0 +1,8 @@
+{
+ "mode": "prefix",
+ "n": 4000,
+ "top1": 0.0,
+ "top3": 0.0,
+ "top5": 0.0,
+ "ckpt": "/root/runs/u6b/prefix_60k_20ep_s42/ckpt/best.pt"
+}

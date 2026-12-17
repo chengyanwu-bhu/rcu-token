@@ -1,0 +1,1 @@
+{"mode": "prefix", "args": {"data": "synthon_token/data/processed/u6", "out": "/root/runs/u6/prefix_60k_s42", "mode": "prefix", "epochs": 10, "bs": 256, "lr": 0.0003, "d": 256, "layers": 3, "seed": 42, "train_n": 60000, "eval_n": 2000, "max_in": 180, "max_out": 120, "aux_w": 1.0, "device": "cuda", "threads": 0}, "best_val_exact": 0.0}

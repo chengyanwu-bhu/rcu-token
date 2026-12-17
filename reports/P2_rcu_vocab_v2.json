@@ -1,0 +1,96 @@
+{
+  "n_reactions": 554842,
+  "instances_with_attach": 503161,
+  "unique_synthons_with_attach": 336945,
+  "instances_tokenized": 499592,
+  "unique_tokens": 11363,
+  "type_instance_ratio": 0.0227,
+  "fg_share": 0.4098,
+  "sig_share": 0.5902,
+  "coverage_curve": {
+    "N>=2": {
+      "vocab": 5451,
+      "coverage": 0.9882
+    },
+    "N>=3": {
+      "vocab": 3852,
+      "coverage": 0.9818
+    },
+    "N>=5": {
+      "vocab": 2554,
+      "coverage": 0.9729
+    },
+    "N>=10": {
+      "vocab": 1470,
+      "coverage": 0.9588
+    },
+    "N>=20": {
+      "vocab": 894,
+      "coverage": 0.9432
+    }
+  },
+  "top_tokens": [
+    {
+      "token": "[FG:aryl@C]",
+      "n": 119357
+    },
+    {
+      "token": "[SIG:C2-*-C3-C2-C2]",
+      "n": 22713
+    },
+    {
+      "token": "[FG:aniline@N]",
+      "n": 22295
+    },
+    {
+      "token": "[FG:amine_3@N]",
+      "n": 17258
+    },
+    {
+      "token": "[SIG:C2-*-C2-C2]",
+      "n": 14177
+    },
+    {
+      "token": "[SIG:C3-*-O1-C3-C2-C2]",
+      "n": 13655
+    },
+    {
+      "token": "[SIG:O2-*-C3-C3-O1]",
+      "n": 13584
+    },
+    {
+      "token": "[FG:amine_2@N]",
+      "n": 10462
+    },
+    {
+      "token": "[SIG:C3-*-O1-C3-C2-C3]",
+      "n": 7356
+    },
+    {
+      "token": "[FG:ester@C]",
+      "n": 6811
+    },
+    {
+      "token": "[SIG:C3-*-C3-C2-C2-O1]",
+      "n": 6773
+    },
+    {
+      "token": "[SIG:C2-*-C3-C2-C3]",
+      "n": 5949
+    },
+    {
+      "token": "[FG:aryl@N]",
+      "n": 5730
+    },
+    {
+      "token": "[SIG:O2-*-C3-C2-O1]",
+      "n": 5729
+    },
+    {
+      "token": "[SIG:O2-*-C3-C2-C2]",
+      "n": 5539
+    }
+  ],
+  "mol_only_instances": 375979,
+  "mol_only_unique": 237562
+}

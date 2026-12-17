@@ -1,0 +1,10 @@
+{
+ "data": "synthon_token/data/processed/g4c_time/rcu",
+ "ckpt": "/root/runs/u3time/ood/rcu/seed42/ckpt/best.pt",
+ "split": "test",
+ "n": 45758,
+ "exact": 0.2668,
+ "tok_acc": 0.4316,
+ "reuse": 0.9995,
+ "pred_len_mean": 2.73
+}

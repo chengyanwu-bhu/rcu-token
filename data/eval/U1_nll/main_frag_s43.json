@@ -1,0 +1,78 @@
+{
+ "n": 20011,
+ "nll_nats_per_seq": 6.003,
+ "bits_per_seq": 8.6605,
+ "nll_nats_per_token": 1.1293,
+ "bits_per_token": 1.6292,
+ "uni_bits_per_token": 6.339,
+ "excess_bits_per_token": -4.7098,
+ "mean_ref_len": 4.316,
+ "teacher_tok_acc": 0.736,
+ "greedy_exact": null,
+ "reuse": 0.0,
+ "exact_by_len": {
+  "2": {
+   "exact": null,
+   "n": 5824
+  },
+  "3": {
+   "exact": null,
+   "n": 3575
+  },
+  "4": {
+   "exact": null,
+   "n": 1345
+  },
+  "5": {
+   "exact": null,
+   "n": 4053
+  },
+  "6": {
+   "exact": null,
+   "n": 1955
+  },
+  "7": {
+   "exact": null,
+   "n": 1357
+  },
+  "8": {
+   "exact": null,
+   "n": 885
+  },
+  "9": {
+   "exact": null,
+   "n": 522
+  },
+  "10": {
+   "exact": null,
+   "n": 262
+  },
+  "11": {
+   "exact": null,
+   "n": 129
+  },
+  "12": {
+   "exact": null,
+   "n": 69
+  },
+  "13": {
+   "exact": null,
+   "n": 22
+  },
+  "14": {
+   "exact": null,
+   "n": 11
+  },
+  "15": {
+   "exact": null,
+   "n": 1
+  },
+  "16": {
+   "exact": null,
+   "n": 1
+  }
+ },
+ "ckpt": "D:\\workbuddy_workplace\\AI逆合成工程\\synthon_token\\runs\\g4_remote\\g4\\main\\frag\\seed43\\ckpt\\best.pt",
+ "data": "D:\\workbuddy_workplace\\AI逆合成工程\\synthon_token\\data\\processed\\g4c\\frag",
+ "split": "test"
+}

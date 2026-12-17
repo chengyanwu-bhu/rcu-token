@@ -1,0 +1,8 @@
+{
+ "mode": "base",
+ "n": 4000,
+ "top1": 0.1542,
+ "top3": 0.2475,
+ "top5": 0.265,
+ "ckpt": "/root/runs/u6b/base_60k_20ep_s42/ckpt/best.pt"
+}

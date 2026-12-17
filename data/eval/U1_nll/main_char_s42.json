@@ -1,0 +1,290 @@
+{
+ "n": 20011,
+ "nll_nats_per_seq": 7.3771,
+ "bits_per_seq": 10.6429,
+ "nll_nats_per_token": 0.2951,
+ "bits_per_token": 0.4258,
+ "uni_bits_per_token": 4.001,
+ "excess_bits_per_token": -3.5752,
+ "mean_ref_len": 23.996,
+ "teacher_tok_acc": 0.9185,
+ "greedy_exact": null,
+ "reuse": 0.0,
+ "exact_by_len": {
+  "3": {
+   "exact": null,
+   "n": 907
+  },
+  "4": {
+   "exact": null,
+   "n": 187
+  },
+  "5": {
+   "exact": null,
+   "n": 626
+  },
+  "6": {
+   "exact": null,
+   "n": 168
+  },
+  "7": {
+   "exact": null,
+   "n": 58
+  },
+  "8": {
+   "exact": null,
+   "n": 588
+  },
+  "9": {
+   "exact": null,
+   "n": 2378
+  },
+  "10": {
+   "exact": null,
+   "n": 1715
+  },
+  "11": {
+   "exact": null,
+   "n": 445
+  },
+  "12": {
+   "exact": null,
+   "n": 447
+  },
+  "13": {
+   "exact": null,
+   "n": 251
+  },
+  "14": {
+   "exact": null,
+   "n": 189
+  },
+  "15": {
+   "exact": null,
+   "n": 183
+  },
+  "16": {
+   "exact": null,
+   "n": 253
+  },
+  "17": {
+   "exact": null,
+   "n": 139
+  },
+  "18": {
+   "exact": null,
+   "n": 179
+  },
+  "19": {
+   "exact": null,
+   "n": 257
+  },
+  "20": {
+   "exact": null,
+   "n": 485
+  },
+  "21": {
+   "exact": null,
+   "n": 1643
+  },
+  "22": {
+   "exact": null,
+   "n": 270
+  },
+  "23": {
+   "exact": null,
+   "n": 301
+  },
+  "24": {
+   "exact": null,
+   "n": 292
+  },
+  "25": {
+   "exact": null,
+   "n": 275
+  },
+  "26": {
+   "exact": null,
+   "n": 280
+  },
+  "27": {
+   "exact": null,
+   "n": 281
+  },
+  "28": {
+   "exact": null,
+   "n": 283
+  },
+  "29": {
+   "exact": null,
+   "n": 292
+  },
+  "30": {
+   "exact": null,
+   "n": 320
+  },
+  "31": {
+   "exact": null,
+   "n": 298
+  },
+  "32": {
+   "exact": null,
+   "n": 295
+  },
+  "33": {
+   "exact": null,
+   "n": 282
+  },
+  "34": {
+   "exact": null,
+   "n": 268
+  },
+  "35": {
+   "exact": null,
+   "n": 283
+  },
+  "36": {
+   "exact": null,
+   "n": 279
+  },
+  "37": {
+   "exact": null,
+   "n": 240
+  },
+  "38": {
+   "exact": null,
+   "n": 258
+  },
+  "39": {
+   "exact": null,
+   "n": 239
+  },
+  "40": {
+   "exact": null,
+   "n": 232
+  },
+  "41": {
+   "exact": null,
+   "n": 253
+  },
+  "42": {
+   "exact": null,
+   "n": 210
+  },
+  "43": {
+   "exact": null,
+   "n": 204
+  },
+  "44": {
+   "exact": null,
+   "n": 210
+  },
+  "45": {
+   "exact": null,
+   "n": 209
+  },
+  "46": {
+   "exact": null,
+   "n": 220
+  },
+  "47": {
+   "exact": null,
+   "n": 165
+  },
+  "48": {
+   "exact": null,
+   "n": 163
+  },
+  "49": {
+   "exact": null,
+   "n": 155
+  },
+  "50": {
+   "exact": null,
+   "n": 136
+  },
+  "51": {
+   "exact": null,
+   "n": 116
+  },
+  "52": {
+   "exact": null,
+   "n": 136
+  },
+  "53": {
+   "exact": null,
+   "n": 112
+  },
+  "54": {
+   "exact": null,
+   "n": 106
+  },
+  "55": {
+   "exact": null,
+   "n": 102
+  },
+  "56": {
+   "exact": null,
+   "n": 94
+  },
+  "57": {
+   "exact": null,
+   "n": 90
+  },
+  "58": {
+   "exact": null,
+   "n": 101
+  },
+  "59": {
+   "exact": null,
+   "n": 94
+  },
+  "60": {
+   "exact": null,
+   "n": 78
+  },
+  "61": {
+   "exact": null,
+   "n": 83
+  },
+  "62": {
+   "exact": null,
+   "n": 56
+  },
+  "63": {
+   "exact": null,
+   "n": 56
+  },
+  "64": {
+   "exact": null,
+   "n": 51
+  },
+  "65": {
+   "exact": null,
+   "n": 40
+  },
+  "66": {
+   "exact": null,
+   "n": 38
+  },
+  "67": {
+   "exact": null,
+   "n": 34
+  },
+  "68": {
+   "exact": null,
+   "n": 34
+  },
+  "69": {
+   "exact": null,
+   "n": 40
+  },
+  "70": {
+   "exact": null,
+   "n": 259
+  }
+ },
+ "ckpt": "D:\\workbuddy_workplace\\AI逆合成工程\\synthon_token\\runs\\g4_remote\\g4\\main\\char\\seed42\\ckpt\\best.pt",
+ "data": "D:\\workbuddy_workplace\\AI逆合成工程\\synthon_token\\data\\processed\\g4c\\char",
+ "split": "test"
+}

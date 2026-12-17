@@ -1,0 +1,10 @@
+{
+ "data": "synthon_token/data/processed/g4c/rcu",
+ "ckpt": "/root/runs/u4/d128/rcu/ckpt/best.pt",
+ "split": "test",
+ "n": 20011,
+ "exact": 0.2378,
+ "tok_acc": 0.3971,
+ "reuse": 0.9995,
+ "pred_len_mean": 2.66
+}

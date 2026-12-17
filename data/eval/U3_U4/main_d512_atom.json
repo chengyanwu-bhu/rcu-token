@@ -1,0 +1,10 @@
+{
+ "data": "synthon_token/data/processed/g4c/atom",
+ "ckpt": "/root/runs/u4/d512/atom/ckpt/best.pt",
+ "split": "test",
+ "n": 20011,
+ "exact": 0.2882,
+ "tok_acc": 0.5518,
+ "reuse": 1.0,
+ "pred_len_mean": 14.45
+}

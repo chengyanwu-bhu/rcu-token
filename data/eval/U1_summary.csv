@@ -1,0 +1,6 @@
+variant,mean_ref_len,bits_per_seq,bits_per_seq_sd,bits_per_token,bits_per_token_sd,uni_bits_per_token,excess_bits_per_token,teacher_tok_acc,teacher_tok_acc_sd,greedy_exact,greedy_tok_acc,exact_per_token,uni_bits_per_seq,acc_if_indep
+rcu,2.69,5.75,0.07,1.56,0.019,5.18,-3.62,0.7526,0.0025,0.3993,0.5463,0.711,13.9,0.466
+attr,7.58,6.41,0.02,0.747,0.002,5.4,-4.66,0.8763,0.0007,0.3858,0.6262,0.882,41.0,0.367
+atom,15.36,9.8,0.43,0.599,0.027,4.15,-3.56,0.8846,0.0065,0.2826,0.5488,0.921,63.8,0.152
+frag,4.32,8.8,0.13,1.655,0.024,6.34,-4.68,0.7316,0.0038,0.2774,0.4635,0.743,27.4,0.26
+char,24.0,10.66,0.18,0.427,0.007,4.0,-3.57,0.918,0.002,0.2768,0.511,0.948,96.0,0.128

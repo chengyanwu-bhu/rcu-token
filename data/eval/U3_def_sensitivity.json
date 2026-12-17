@@ -1,0 +1,63 @@
+{
+ "n_instances": 503161,
+ "n_unique": 336945,
+ "n_ok": 499592,
+ "fail": 3569,
+ "variants": {
+  "C": {
+   "n_types": 11363,
+   "type_instance_ratio": 0.0227,
+   "instances": 499592,
+   "cov_N3": 0.9818,
+   "cov_N10": 0.9588,
+   "top1_share": 0.2389,
+   "top1": "[FG:aryl@C]",
+   "fg_share": 0.4098,
+   "agree_with_C": 1.0
+  },
+  "r1": {
+   "n_types": 4405,
+   "type_instance_ratio": 0.0088,
+   "instances": 499592,
+   "cov_N3": 0.9931,
+   "cov_N10": 0.9845,
+   "top1_share": 0.2389,
+   "top1": "[FG:aryl@C]",
+   "fg_share": 0.4098,
+   "agree_with_C": 0.4422
+  },
+  "r3": {
+   "n_types": 30046,
+   "type_instance_ratio": 0.0601,
+   "instances": 499592,
+   "cov_N3": 0.948,
+   "cov_N10": 0.8963,
+   "top1_share": 0.2389,
+   "top1": "[FG:aryl@C]",
+   "fg_share": 0.4098,
+   "agree_with_C": 0.4764
+  },
+  "fg_only": {
+   "n_types": 40,
+   "type_instance_ratio": 0.0001,
+   "instances": 499592,
+   "cov_N3": 1.0,
+   "cov_N10": 1.0,
+   "top1_share": 0.4675,
+   "top1": "[EL:C]",
+   "fg_share": 0.4098,
+   "agree_with_C": 0.4098
+  },
+  "topo_only": {
+   "n_types": 20489,
+   "type_instance_ratio": 0.041,
+   "instances": 499592,
+   "cov_N3": 0.9681,
+   "cov_N10": 0.9255,
+   "top1_share": 0.0456,
+   "top1": "[SIG:C2-*-C3-C2-C2]",
+   "fg_share": 0.0,
+   "agree_with_C": 0.5902
+  }
+ }
+}

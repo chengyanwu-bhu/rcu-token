@@ -1,0 +1,10 @@
+{
+ "data": "synthon_token/data/processed/g4c/frag",
+ "ckpt": "/root/runs/u4/d256/frag/ckpt/best.pt",
+ "split": "test",
+ "n": 20011,
+ "exact": 0.1627,
+ "tok_acc": 0.3367,
+ "reuse": 0.93,
+ "pred_len_mean": 4.22
+}

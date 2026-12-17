@@ -1,0 +1,10 @@
+{
+ "data": "synthon_token/data/processed/g4c/bpe",
+ "ckpt": "/root/runs/u2/main/bpe/seed44/ckpt/best.pt",
+ "split": "test",
+ "n": 20011,
+ "exact": 0.2283,
+ "tok_acc": 0.4525,
+ "reuse": 1.0,
+ "pred_len_mean": 10.88
+}

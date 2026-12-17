@@ -1,0 +1,58 @@
+{
+ "n": 20011,
+ "nll_nats_per_seq": 4.4507,
+ "bits_per_seq": 6.421,
+ "nll_nats_per_token": 0.5185,
+ "bits_per_token": 0.748,
+ "uni_bits_per_token": 5.4042,
+ "excess_bits_per_token": -4.6562,
+ "mean_ref_len": 7.584,
+ "teacher_tok_acc": 0.8758,
+ "greedy_exact": null,
+ "reuse": 0.0,
+ "exact_by_len": {
+  "4": {
+   "exact": null,
+   "n": 10
+  },
+  "5": {
+   "exact": null,
+   "n": 11
+  },
+  "6": {
+   "exact": null,
+   "n": 15474
+  },
+  "11": {
+   "exact": null,
+   "n": 2
+  },
+  "12": {
+   "exact": null,
+   "n": 286
+  },
+  "13": {
+   "exact": null,
+   "n": 4178
+  },
+  "16": {
+   "exact": null,
+   "n": 1
+  },
+  "19": {
+   "exact": null,
+   "n": 2
+  },
+  "20": {
+   "exact": null,
+   "n": 31
+  },
+  "24": {
+   "exact": null,
+   "n": 16
+  }
+ },
+ "ckpt": "D:\\workbuddy_workplace\\AI逆合成工程\\synthon_token\\runs\\g4_remote\\g4\\main\\attr\\seed44\\ckpt\\best.pt",
+ "data": "D:\\workbuddy_workplace\\AI逆合成工程\\synthon_token\\data\\processed\\g4c\\attr",
+ "split": "test"
+}

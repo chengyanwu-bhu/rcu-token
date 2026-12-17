@@ -1,0 +1,170 @@
+{
+ "n": 20011,
+ "nll_nats_per_seq": 6.7637,
+ "bits_per_seq": 9.7579,
+ "nll_nats_per_token": 0.4135,
+ "bits_per_token": 0.5965,
+ "uni_bits_per_token": 4.1542,
+ "excess_bits_per_token": -3.5577,
+ "mean_ref_len": 15.359,
+ "teacher_tok_acc": 0.8852,
+ "greedy_exact": null,
+ "reuse": 0.0,
+ "exact_by_len": {
+  "3": {
+   "exact": null,
+   "n": 907
+  },
+  "4": {
+   "exact": null,
+   "n": 309
+  },
+  "5": {
+   "exact": null,
+   "n": 710
+  },
+  "6": {
+   "exact": null,
+   "n": 2276
+  },
+  "7": {
+   "exact": null,
+   "n": 1230
+  },
+  "8": {
+   "exact": null,
+   "n": 2105
+  },
+  "9": {
+   "exact": null,
+   "n": 384
+  },
+  "10": {
+   "exact": null,
+   "n": 195
+  },
+  "11": {
+   "exact": null,
+   "n": 274
+  },
+  "12": {
+   "exact": null,
+   "n": 340
+  },
+  "13": {
+   "exact": null,
+   "n": 479
+  },
+  "14": {
+   "exact": null,
+   "n": 587
+  },
+  "15": {
+   "exact": null,
+   "n": 542
+  },
+  "16": {
+   "exact": null,
+   "n": 736
+  },
+  "17": {
+   "exact": null,
+   "n": 1946
+  },
+  "18": {
+   "exact": null,
+   "n": 548
+  },
+  "19": {
+   "exact": null,
+   "n": 576
+  },
+  "20": {
+   "exact": null,
+   "n": 524
+  },
+  "21": {
+   "exact": null,
+   "n": 513
+  },
+  "22": {
+   "exact": null,
+   "n": 436
+  },
+  "23": {
+   "exact": null,
+   "n": 439
+  },
+  "24": {
+   "exact": null,
+   "n": 427
+  },
+  "25": {
+   "exact": null,
+   "n": 374
+  },
+  "26": {
+   "exact": null,
+   "n": 370
+  },
+  "27": {
+   "exact": null,
+   "n": 352
+  },
+  "28": {
+   "exact": null,
+   "n": 317
+  },
+  "29": {
+   "exact": null,
+   "n": 291
+  },
+  "30": {
+   "exact": null,
+   "n": 240
+  },
+  "31": {
+   "exact": null,
+   "n": 226
+  },
+  "32": {
+   "exact": null,
+   "n": 194
+  },
+  "33": {
+   "exact": null,
+   "n": 172
+  },
+  "34": {
+   "exact": null,
+   "n": 173
+  },
+  "35": {
+   "exact": null,
+   "n": 138
+  },
+  "36": {
+   "exact": null,
+   "n": 128
+  },
+  "37": {
+   "exact": null,
+   "n": 90
+  },
+  "38": {
+   "exact": null,
+   "n": 97
+  },
+  "39": {
+   "exact": null,
+   "n": 58
+  },
+  "40": {
+   "exact": null,
+   "n": 308
+  }
+ },
+ "ckpt": "D:\\workbuddy_workplace\\AI逆合成工程\\synthon_token\\runs\\g4_remote\\g4\\main\\atom\\seed44\\ckpt\\best.pt",
+ "data": "D:\\workbuddy_workplace\\AI逆合成工程\\synthon_token\\data\\processed\\g4c\\atom",
+ "split": "test"
+}

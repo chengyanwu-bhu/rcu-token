@@ -1,0 +1,72 @@
+[
+ {
+  "variant": "rcu",
+  "seed": 42,
+  "rc": 0,
+  "secs": 1115.1,
+  "best": {
+   "epoch": 14,
+   "step": 6600,
+   "elapsed_min": 13.9,
+   "exact": 0.29175,
+   "tok_acc": 0.3564276485788114,
+   "reuse": 0.998546511627907
+  }
+ },
+ {
+  "variant": "attr",
+  "seed": 42,
+  "rc": 0,
+  "secs": 1276.5,
+  "best": {
+   "epoch": 14,
+   "step": 6600,
+   "elapsed_min": 15.9,
+   "exact": 0.2755,
+   "tok_acc": 0.36260714285714285,
+   "reuse": 0.9998035714285715
+  }
+ },
+ {
+  "variant": "atom",
+  "seed": 42,
+  "rc": 0,
+  "secs": 1698.3,
+  "best": {
+   "epoch": 19,
+   "step": 8800,
+   "elapsed_min": 28.2,
+   "exact": 0.17,
+   "tok_acc": 0.1878358901700215,
+   "reuse": 1.0
+  }
+ },
+ {
+  "variant": "frag",
+  "seed": 42,
+  "rc": 0,
+  "secs": 1287.6,
+  "best": {
+   "epoch": 18,
+   "step": 8360,
+   "elapsed_min": 20.3,
+   "exact": 0.138,
+   "tok_acc": 0.1407442748091603,
+   "reuse": 0.9778332354668232
+  }
+ },
+ {
+  "variant": "char",
+  "seed": 42,
+  "rc": 0,
+  "secs": 2428.5,
+  "best": {
+   "epoch": 19,
+   "step": 8800,
+   "elapsed_min": 40.4,
+   "exact": 0.173,
+   "tok_acc": 0.1566948649870071,
+   "reuse": 1.0
+  }
+ }
+]
